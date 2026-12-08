@@ -94,7 +94,7 @@ Government Polytechnic Pune | 2019–2022
 
 ## 🤝 Connect With Me
 
-**LinkedIn:** [Om Shete]([https://linkedin.com/in/om-shete](https://www.linkedin.com/in/om-shete-53831623a/))
+**LinkedIn:** [Om Shete](https://www.linkedin.com/in/om-shete-53831623a/)
 
 **GitHub:** [@omshete](https://github.com/omshete)
 
